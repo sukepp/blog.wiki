@@ -1,16 +1,14 @@
-# 1. 搭建方式
+# 1. 方式介绍
 
-我的关于计算机方面的blog和Note记录平台搭建方式如下：
+- 搭建方式
+  - 服务端：Github wiki功能
+  - 本地：
+    - Git 版本控制工具
+    - Typora Markdown编辑器
 
-- 服务端：Github wiki功能
-- 本地：
-  - Git 版本控制工具
-  - Typora Markdown编辑器
-
-查看链接如下：
-
-- [blog](https://github.com/sukepp/blog/wiki)
-- [note](https://github.com/sukepp/note/wiki)
+- 链接：
+  - [blog](https://github.com/sukepp/blog/wiki)
+  - [note](https://github.com/sukepp/note/wiki)
 
 # 2. 使用原因
 
@@ -20,7 +18,7 @@
 
     - CSDN，简书等博客网站
 
-      这些网站对Markdown语法的支持并不完善，用户体验个人感觉不是非常友好。
+      这些网站对Markdown语法的支持并不完善，编辑时的用户体验个人感觉不是非常友好，但是CSDN支持导入Markdown，所以也可以后期直接导入CSDN。
 
     - Hexo, Hugo等静态网站模板
 
@@ -112,3 +110,5 @@ git push
 - Github wiki就像是一本书，Pages就是每一页，Home.md就是目录，Pages是list结构，目录是一种tree结构，通过tree查找复杂度（O(log(N))）会远远小于使用list查找复杂度（O(N)）。
 - 未避免命名冲突，文件采用目录编号（多级） + 文件编号命名，这个类似于Java中为了避免类的命名冲突采用Package命名规则。
 - Home.md中超链接中使用了简化命名，因为已经具备了层次结构，不需要再规避命名冲突，所以显示的只是简化命名，但是实际链接仍然是复杂命名，此处用到了OOP中封装的思想，用户并不需要了解到底层命名的复杂操作。
+
+- 虽然说没有绝对的权威，但是查询资料时还是尽量要找相对权威一些的网站或个人，比如说工具官网或者源码，避免多走弯路。
