@@ -14,5 +14,3 @@
 
 # 08_Tools
 
-- [01_Blog_and_Note_Website](08_01_Blog_and_Note_Website)
-
